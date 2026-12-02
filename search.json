@@ -450,21 +450,21 @@
     ]
   },
   {
-    "objectID": "week 6.html#exercise-1",
-    "href": "week 6.html#exercise-1",
+    "objectID": "week 6.html#deliverable-related-to-this-week",
+    "href": "week 6.html#deliverable-related-to-this-week",
     "title": "6  Packages",
-    "section": "6.2 Exercise 1",
-    "text": "6.2 Exercise 1\nFollow the guided tutorial on R package development from this page.",
+    "section": "6.2 Deliverable related to this week",
+    "text": "6.2 Deliverable related to this week\nPart of the course deliverables is sharing reusable code, as Shiny app or R package. See the Deliverables page for more info.\nSet up a version controlled workflow to develop either an R package or a Shiny app. The topic of this R package or Shiny app may be anything, as long as the finished product is non-trivial. That is, the R package or Shiny app should have clear functionality and contain more than boilerplate code or defaults. Make sure to document the development process step-by-step with git commits, and make the end-product referencable with a Zenodo DOI.\nThe finished end-product of this exercise should be handed in as part of the course deliverables.",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Packages</span>"
     ]
   },
   {
-    "objectID": "week 6.html#exercise-2",
-    "href": "week 6.html#exercise-2",
+    "objectID": "week 6.html#exercise",
+    "href": "week 6.html#exercise",
     "title": "6  Packages",
-    "section": "6.3 Exercise 2",
-    "text": "6.3 Exercise 2\nSet up a version controlled workflow to develop either an R package or a Shiny app. The topic of this R package or Shiny app may be anything, as long as the finished product is non-trivial. That is, the R package or Shiny app should have clear functionality and contain more than boilerplate code or defaults. Make sure to document the development process step-by-step with git commits, and make the end-product referencable with a Zenodo DOI.\nThe finished end-product of this exercise should be handed in as part of the course deliverables.",
+    "section": "6.3 Exercise",
+    "text": "6.3 Exercise\nFollow ‘Part 1’ of the guided tutorial on R package development from this page. Save the R package you create in your portfolio, and hand in within 1 week.",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Packages</span>"
     ]
